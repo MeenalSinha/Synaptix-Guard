@@ -1,0 +1,21 @@
+# ===============================
+# LIVE FRAUD RULES
+# Editable during demo
+# ===============================
+
+# Rule 1: High-value transaction
+AMOUNT_THRESHOLD=10000
+
+# Rule 2: High-risk categories
+BLOCK_CATEGORY=gambling
+BLOCK_CATEGORY=crypto
+BLOCK_CATEGORY=betting
+
+# Rule 3: High-risk countries
+BLOCK_COUNTRY=NG
+BLOCK_COUNTRY=PK
+BLOCK_COUNTRY=UA
+
+# Rule 4: Merchant watchlist
+WATCH_MERCHANT=CasinoX
+WATCH_MERCHANT=BetNow
