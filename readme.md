@@ -215,13 +215,10 @@ synaptix-guard/
 ├── requirements.txt             # Python dependencies
 ├── README.md                    # This file
 │
-├── data/                        # Sample data files
-│   ├── transactions.csv         # Live transaction stream
-│   ├── customers.csv            # Customer risk profiles
-│   └── fraud_rules.txt          # Dynamic fraud rules
-│
-└── diagrams/
-    └── system_architecture.png  # System diagram
+└── data/                        # Sample data files
+    ├── transactions.csv         # Live transaction stream
+    ├── customers.csv            # Customer risk profiles
+    └── fraud_rules.txt          # Dynamic fraud rules
 ```
 
 ---
